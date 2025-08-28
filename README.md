@@ -13,7 +13,7 @@ MET由 [MaaFramework](https://github.com/MaaXYZ/MaaFramework) 驱动
 >MET可以自动刷本/完成每日/掉线重启,让你解放双手,放心挂机
 
 >[!NOTE]
->作者本人已经退坑，暂不更新，可以去看看接手项目[Maa-for-ETERNAL-TREE](https://github.com/caicai00001/Maa-for-ETERNAL-TREE)
+>作者本人已经退坑，暂不更新，请移步接手项目：[MAATree](https://github.com/caicai00001/MAATree)
 
 ## 声明
  - **本项目仅供学习交流使用，项目维护者对不当使用本项目而造成的后果不负任何责任。**
