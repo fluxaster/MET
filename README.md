@@ -1,3 +1,5 @@
+
+
 <!-- markdownlint-disable MD033 MD041 -->
 <p align="center">
 </p>
@@ -51,7 +53,7 @@ MET功能:
 >[!NOTE]
 > - **不支持pc端,请用模拟器**
 > - **请将模拟器的分辨率设置为`1280x720`(可以将显示的窗口缩小)，DPI为`240`,并确保开启**`本地adb连接`
-> - **将压缩包解压到文件夹后，双击`MET.exe`(图形化界面)或者`MaaPiCli.exe`(命令行界面)**
+> - **将压缩包解压到文件夹后，双击`MFAWPF.exe`(图形化界面)或者`MaaPiCli.exe`(命令行界面)**
 > - **如果需要多开,请将脚本复制多份**
 >如用mumu模拟器请关闭后台保活
 
@@ -116,4 +118,3 @@ MET功能:
 本项目由 **[MaaFramework](https://github.com/MaaXYZ/MaaFramework)** 强力驱动！
  
 感谢 **[MFAWPF](https://github.com/SweetSmellFox/MFAWPF)** 提供的GUI!
-
